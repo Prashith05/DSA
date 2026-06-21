@@ -1,0 +1,10 @@
+HI READER I HAVE A PURPOSE TO CREATE THIS REPOSITORY, IT IS DOCUMENTING MY DSA JOURNY
+
+I had faced a lot of rejection in my interviews not because of the knowledge i have in those subjects(programming language)
+It is because of lack of DSA Knowledge
+The knowledge about Time complexity, Space complexity, Advance Algorithm concepts, which helps the code to be written in the best executional way.
+
+
+
+So i had desided to master it, For that i had created this Repository as a starting point 
+Here i am going to document my DSA Journy, which will also help full to revise and recall it later and also the persons who wants to know about me can get a idea about what i am going through
